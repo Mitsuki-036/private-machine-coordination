@@ -1,7 +1,5 @@
 # Private machine coordination imposes systemic costs through human behavioural friction
 
-Analysis code and data for the manuscript by Minghao Shi, Zuhong Liu and Ronggang Zhou.
-
 ## Run
 
 Use Python 3.11 in a fresh environment. From the extracted package directory run
